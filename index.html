@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>வாசகர் உதவி · Cyber Security &amp; Network Engineering</title>
+  <title>இலவசப் பதிவிறக்கம் மற்றும் வாசகர் உதவி · Cyber Security &amp; Network Engineering</title>
   <meta name="description" content="ஹரி ராஜகோபாலன் எழுதிய Cyber Security & Network Engineering — எளிய தமிழில் ஓர் அறிமுகக் கையேடு. வாசகர் உதவி மற்றும் திருத்தங்கள்.">
   <meta name="theme-color" content="#0b132b">
   <style>
@@ -17,11 +17,20 @@
   </style>
 </head>
 <body>
-  <header class="masthead"><div class="wrap"><div class="brand" lang="en">Hari Rajagopalan · Book Support</div><a href="#support">வாசகர் உதவி</a> · <a href="#english" lang="en">English</a></div></header>
+  <header class="masthead"><div class="wrap"><div class="brand" lang="en">Hari Rajagopalan · Book Support</div><a href="#download">புத்தகத்தைப் பதிவிறக்க</a> · <a href="#support">வாசகர் உதவி</a> · <a href="#english" lang="en">English</a></div></header>
   <main class="wrap">
     <section class="hero" aria-labelledby="book-title">
       <div><p class="eyebrow">வாசகர் உதவி மற்றும் திருத்தங்கள்</p><h1 id="book-title" lang="en">Cyber Security &amp; Network Engineering</h1><p class="subtitle">எளிய தமிழில் ஓர் அறிமுகக் கையேடு</p><p class="byline">ஹரி ராஜகோபாலன்</p><p class="role" lang="en">Systems, Networks &amp; Cyber Security Engineer | App Developer</p></div>
       <img class="cover" src="cover.jpg" width="1086" height="1448" alt="Cyber Security &amp; Network Engineering புத்தக அட்டை: Server அறைப் பாதை, தமிழில் துணைத்தலைப்பு மற்றும் ஆசிரியர் பெயர்.">
+    </section>
+    <section class="card" id="download" aria-labelledby="download-title">
+      <h2 id="download-title">புத்தகத்தை இலவசமாகப் படிக்கலாம்</h2>
+      <p id="download-intro">இந்தியா உட்பட அனைத்து நாடுகளிலும் உள்ள தமிழ் வாசகர்களுக்காக, அறிமுகக் காலத்தில் இந்தப் புத்தகத்தை இலவசமாகப் பதிவிறக்கலாம். கட்டணம் அல்லது பதிவு தேவையில்லை.</p>
+      <p>இலவசப் பதிவிறக்கக் காலம்: <time datetime="2026-11-26">26 நவம்பர் 2026</time> முதல் <time datetime="2027-02-25">25 பிப்ரவரி 2027</time> வரை (Pacific Time).</p>
+      <div class="actions" id="free-downloads"><a class="button primary" href="https://github.com/harimalar/tamil-cyber-security-book-support/releases/download/free-launch-2026-11-26/Tamil_Cyber_Security_Book.epub" download>EPUB பதிவிறக்கம் · 8.3 MB</a><a class="button" href="https://github.com/harimalar/tamil-cyber-security-book-support/releases/download/free-launch-2026-11-26/Tamil_Cyber_Security_Book.pdf" download>PDF பதிவிறக்கம் · 9.8 MB</a></div>
+      <p id="download-expired" hidden>அறிமுகக் கால இலவசப் பதிவிறக்கம் முடிந்துவிட்டது. அடுத்த வெளியீட்டின் விவரங்கள் இங்கே அறிவிக்கப்படும்.</p>
+      <p>iPhone, iPad அல்லது Mac-ல் EPUB கோப்பைப் பதிவிறக்கி Books App-ல் திறக்கலாம். EPUB-ல் எழுத்தின் அளவை மாற்றிக்கொள்ளலாம். PDF-ல் புத்தகத்தின் பக்க அமைப்பு அப்படியே இருக்கும்.</p>
+      <p class="english" id="download-english" lang="en">Free introductory downloads worldwide, including India, through 25 February 2027 (Pacific Time). No payment or account is required. Downloaded copies remain yours to read after this period. Kindle store publication is being prepared separately.</p>
     </section>
     <section class="card" id="support" aria-labelledby="support-title">
       <h2 id="support-title">உங்களுக்கு உதவி தேவையா?</h2>
@@ -37,5 +46,15 @@
     <section class="card english" id="english" lang="en" aria-labelledby="english-title"><h2 id="english-title">Reader support</h2><p>Report a typo, request clarification, or tell us about a reading or image-display problem using the GitHub Issues links above. Include the chapter, section title, reading app, device and edition date. Page numbers can change in reflowable ebooks.</p><p>This page does not collect support requests itself and has no analytics or tracking scripts. GitHub hosts this page and handles submitted issues under its own policies. Please keep personal information out of public issues.</p></section>
   </main>
   <footer class="footer"><div class="wrap"><p>ஹரி ராஜகோபாலன்</p><p lang="en">Book support · Updated 26 November 2026</p></div></footer>
+  <script>
+    // Keep the displayed offer aligned with the published introductory period.
+    if (Date.now() >= Date.parse('2027-02-26T08:00:00Z')) {
+      document.getElementById('free-downloads').remove();
+      document.getElementById('download-expired').hidden = false;
+      document.getElementById('download-title').textContent = 'புத்தக வெளியீட்டு விவரங்கள்';
+      document.getElementById('download-intro').remove();
+      document.getElementById('download-english').textContent = 'The introductory free download period has ended. Previously downloaded copies remain available for you to read. Details of the next release will be announced here.';
+    }
+  </script>
 </body>
 </html>
