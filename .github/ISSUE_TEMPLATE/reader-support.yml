@@ -1,0 +1,26 @@
+name: Reader support / வாசகர் உதவி
+description: Ask a question or report a correction or display problem.
+title: "[Reader support] "
+body:
+  - type: markdown
+    attributes:
+      value: "தமிழ் அல்லது English-ல் எழுதலாம். This request is public. Do not include passwords, tax IDs, addresses or other private information."
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and section / அத்தியாயம் மற்றும் தலைப்பு
+      placeholder: "Example: Chapter 08, TCP and UDP"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Question or problem / கேள்வி அல்லது சிக்கல்
+      description: Explain the issue and, if relevant, suggest a correction.
+    validations:
+      required: true
+  - type: input
+    id: reading
+    attributes:
+      label: Reading app, device and edition date
+      description: Useful for display problems. Do not include serial numbers or account details.
